@@ -23,5 +23,6 @@ Old Orchestration URL
 **https://www.youtube.com/watch?v=NgwDFccet60&t=166s**
 
 
+UML Terminology!
 
-
+http://aviadezra.blogspot.in/2009/05/uml-association-aggregation-composition.html
