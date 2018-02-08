@@ -30,3 +30,10 @@ https://wiki.mef.net/display/CESG/LSO+Allegro
 UML Terminology!
 
 http://aviadezra.blogspot.in/2009/05/uml-association-aggregation-composition.html
+
+
+
+**System Level – **
+Rest Status Check 
+NRI should have a state information for BI- 
+Are the connectors online ?Is BI – about to do the rest call ?
